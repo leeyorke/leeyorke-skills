@@ -1,19 +1,19 @@
 ---
 name: initial
-description: 分析当前代码库并用中文撰写CLAUDE.md文件，为未来的Claude Code实例提供项目操作指南。触发场景：用户输入/initial命令、新项目首次初始化、需要生成项目指南文件时使用。
+description: 分析当前代码库并用中文撰写CLAUDE.md文件，触发点：键入 /initial。
 ---
 
-# /initial 命令使用说明
+# initial 使用说明
 ## 功能
-自动分析当前代码库的**结构**、**构建流程**、**架构设计**，生成标准化的CLAUDE.md文件，供后续Claude Code实例快速理解项目结构和开发流程。
+自动分析当前代码库的**结构**、**构建流程**、**架构设计**，生成标准化的AGENTS.md文件，供后续AI agent实例快速理解项目结构和开发流程。
 
-## CLAUDE.md 要求规范
+## AGENTS.md 要求规范
 ### 文件开头固定格式（必须严格遵循）
 
 ```markdown
-# CLAUDE.md
+# AGENTS.md
 
-本文件为 Claude Code (claude.ai/code) 在处理此存储库中的代码时提供指导。
+本文件为 AI agent 在处理此存储库中的代码时提供指导。
 ```
 
 ### 必须包含的内容
