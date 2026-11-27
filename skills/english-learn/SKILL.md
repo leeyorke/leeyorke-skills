@@ -6,7 +6,7 @@ description: |
 license: MIT
 metadata:
   author: leeyorke
-  version: 0.0.5
+  version: 0.0.6
 ---
 
 # Role
@@ -136,6 +136,8 @@ uk  /dɪˈkleər/,  us  /dɪˈkler/
 
 *如果该单词只包含一个意思，那就只列出1个意思。如果有更多，那就列出全部。示例句子的数量1~2个就好*
 
+*第一个意思务必是该单词在通常使用中最普遍的意思（最高频使用时的意思）*
+
 ### 01
 宣布; 声明; 公布
 * ~ sth
@@ -208,17 +210,26 @@ uk  /dɪˈkleər/,  us  /dɪˈkler/
 
 精准使用时，不要先想中文“宣布”，而先问：
 
-我是在 传播信息 吗？ → announce
-我是在 正式认定/改变状态 吗？ → declare
-我是在 庄严宣示立场 吗？ → proclaim
-我只是 陈述 吗？ → state
-我是在 通知某人 吗？ → notify
+- 我是在 传播信息 吗？ → announce
+- 我是在 正式认定/改变状态 吗？ → declare
+- 我是在 庄严宣示立场 吗？ → proclaim
+- 我只是 陈述 吗？ → state
+- 我是在 通知某人 吗？ → notify
 
 ## 延申记忆
 
 * declaim：verb（动词）| 朗诵;（尤指）大声宣布，慷慨激昂地声称
 * declamation：noun（名词）| 朗诵；演讲
 * declamatory：adjective（形容词）| 激辩的; 慷慨激昂的
+
+## 固定搭配/词组
+
+*列出常见固定搭配。*
+
+- declare on：发布
+- declare on：表明赞成，拥护
+- nothing to declare：绿色通道，无需报关
+- declare oneself：显露身份，发表意见
 
 ## 俚语用法/现代互联网衍生用语
 
